@@ -15,3 +15,4 @@ directly creating file in local mechine adding it to github <br>
 branches are part of project like to develop web application in which a branch which deal with frontend other deal with backend of the web app and other user data to database <br>
 12.  to check branch - git branch <br>
 13. to rename a branch - git branch -M new_name <br>
+14. to add default branch where to push - git push -u origin main <br>
