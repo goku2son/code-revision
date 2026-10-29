@@ -1,4 +1,4 @@
 # code-revision
 this repo contain code related to language you want to revise
 <br>
-1. python
+1. git and github tutorial
