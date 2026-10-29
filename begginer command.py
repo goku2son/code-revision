@@ -1,5 +1,5 @@
 print("Hello, World!")
-#a=input("Enter your name: ") taking input from user
+a=input("Enter your name: ") #taking input from user
 #string operations
 name = "Alice"
 concatenated_string = "Hello, " + name + "!"
