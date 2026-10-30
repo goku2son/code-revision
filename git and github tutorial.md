@@ -21,4 +21,5 @@ branches - it help to create check point from where you can develop a project in
 15. to add new branch - git checkout -b branchname <br> 
 16. to work on different branch - git checkout branchname <br>
 17. to delete new branch - git branch -d branchname (you can't delete the branch on which you are currently working on) <br> 
-18. 
+18. to compare any branch changes with currently working branch - git diff branchwhichisbeingcompared
+19. to merge two branches - git merge branchname
