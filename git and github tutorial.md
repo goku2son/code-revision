@@ -16,3 +16,7 @@ branches are part of project like to develop web application in which a branch w
 12.  to check branch - git branch <br>
 13. to rename a branch - git branch -M new_name <br>
 14. to add default branch where to push - git push -u origin main <br>
+branches - it help to create check point from where you can develop a project in 2 line later you can merge both branches
+15. to add new branch - git checkout -b branchname 
+16. to work on different branch - git checkout branchname
+17. to delete new branch - git branch -d branchname 
