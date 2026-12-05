@@ -29,7 +29,7 @@ int main() {
        // printf("invalid age");
     //}
    //age>=18 ? printf("you are eligible to vote") : printf("you are not eligible to vote");
-      int n;
+   /* int n;
       printf("enter your no:  ");
       scanf("%d",&n);
     switch(n>=0){
@@ -61,7 +61,7 @@ int main() {
 
     }
   }
-    
-   return 0;
+    */
+    return 0;
 }
 
