@@ -10,7 +10,7 @@ basic of git and github
 8. push - upload the changes from your local mechine to github - git push origin main <br>
 9. init - add git feature in a folder - git init <br>
 directly creating file in local mechine adding it to github <br>
-10. for that add a remote link where to your push code or file in github - git add origin url <br>
+10. for that add a remote link where to your push code or file in github - git remote add origin url <br>
 here origin is reference name of url from where to push name can be different and add multiple repo where you push your code <br>
 11. to verify or know your repo where to push - git remote -v <br>
 branches are part of project like to develop web application in which a branch which deal with frontend other deal with backend of the web app and other user data to database <br>
